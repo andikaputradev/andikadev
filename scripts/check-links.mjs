@@ -12,6 +12,7 @@ const validRoutes = new Set([
   '/layanan/web3-blockchain',
   '/kontak',
   '/kebijakan-privasi',
+  '/hwpos',
   '/blog',
   '/feed.xml',
   '/llms.txt',

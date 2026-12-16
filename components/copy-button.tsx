@@ -3,7 +3,15 @@
 import { useState } from 'react'
 import { Check, Copy } from 'lucide-react'
 
-export function CopyButton({ text, label = 'Copy' }: { text: string; label?: string }) {
+export function CopyButton({
+  text,
+  label = 'Copy',
+  copiedLabel = 'Copied',
+}: {
+  text: string
+  label?: string
+  copiedLabel?: string
+}) {
   const [copied, setCopied] = useState(false)
 
   async function copy() {
@@ -19,7 +27,7 @@ export function CopyButton({ text, label = 'Copy' }: { text: string; label?: str
       className="inline-flex items-center gap-2 rounded-full bg-zinc-900 px-4 py-2 text-xs font-medium text-white hover:bg-zinc-700 transition-colors"
     >
       {copied ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
-      <span aria-live="polite">{copied ? 'Copied' : label}</span>
+      <span aria-live="polite">{copied ? copiedLabel : label}</span>
     </button>
   )
 }

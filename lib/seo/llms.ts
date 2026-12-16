@@ -47,6 +47,11 @@ const profilePages: LlmsLink[] = [
     summary: 'Daftar lengkap lima fokus layanan teknis pengembangan perangkat lunak.',
   },
   {
+    title: 'HW POS',
+    path: '/hwpos',
+    summary: 'Aplikasi kasir dan back office HW POS: unduhan pemasang Windows, panduan pemasangan, tangkapan layar, dan batas versi 1.0.0.',
+  },
+  {
     title: 'Kontak Langsung',
     path: '/kontak',
     summary: 'Formulir konsultasi proyek, email resmi, dan tautan komunikasi WhatsApp.',

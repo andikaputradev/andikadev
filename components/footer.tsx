@@ -43,6 +43,7 @@ export function Footer({ hasBlog = false }: FooterProps) {
     { name: 'Beranda', href: '/' },
     { name: 'Tentang', href: '/tentang' },
     { name: 'Layanan', href: '/layanan' },
+    { name: 'HW POS', href: '/hwpos' },
     ...(hasBlog ? [{ name: 'Blog', href: '/blog' }] : []),
     { name: 'Kontak', href: '/kontak' },
     { name: 'Kebijakan Privasi', href: '/kebijakan-privasi' },

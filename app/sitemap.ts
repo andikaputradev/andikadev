@@ -17,6 +17,7 @@ const staticPageMap: Record<string, string> = {
   'layanan/web3-blockchain': 'app/layanan/web3-blockchain/page.tsx',
   kontak: 'app/kontak/page.tsx',
   'kebijakan-privasi': 'app/kebijakan-privasi/page.tsx',
+  hwpos: 'app/hwpos/page.tsx',
 }
 
 function getFileDate(relativePath: string): Date {

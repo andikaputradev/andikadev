@@ -41,3 +41,14 @@
 - **Infrastruktur dan DevOps**: Docker, Kubernetes, Terraform, GitHub Actions, Linux, Ansible
 - **Lapisan aplikasi**: TypeScript, Next.js, React, PostgreSQL, Redis, Node.js
 - **Riset dan analitik**: Python, NumPy, Pandas, Jupyter, R, SciPy
+
+## Produk: HW POS
+
+- Nama: HW POS (HolyWings POS), aplikasi kasir dan back office untuk toko. Halaman resmi: https://andikadev.com/hwpos
+- Versi 1.0.0, dirilis 16 Desember 2026. Sumber: catatan rilis proyek HW POS dari pemilik (`CATATAN-RILIS.md`).
+- Platform yang tersedia untuk diunduh: Windows 10 dan 11 64-bit, berkas `HWPOS-Setup-1.0.0.exe` (16801792 byte, SHA-256 `c99f2aa3086d9cb87bddae09fbc97c55216eb1a863e5d5f0dda28c70081fbd55`), dipasang tanpa hak admin, belum bertanda tangan digital.
+- Android: APK sudah dibangun dan ditandatangani dengan kunci rilis HW POS, tetapi belum dibagikan karena Android menolak server beralamat http dan alamat server https belum ada. Belum dipasang di perangkat Android sungguhan.
+- Aplikasi memerlukan server HW POS (API dan database PostgreSQL). Pemasang hanya membawa aplikasi kasir. Paket server siap pakai belum dibagikan secara publik.
+- Alamat server aplikasi Windows: bawaan `http://127.0.0.1:3000` (server di PC yang sama), dapat diganti lewat `hwpos.config.json` di samping `HWPOS.exe` berisi `{ "apiUrl": "https://alamat-server" }`.
+- Fitur yang terlihat di aplikasi 1.0.0: kasir dengan banyak satuan, Open Bill, Riwayat Penjualan, Biaya, Cek Harga, Selesai Shift; Back Office (Master Data, Pembelian, Penjualan, Persediaan, Konsinyasi, Akuntansi, Proses Data, Laporan, Pengaturan); antrean sinkronisasi offline-first (lolos uji di Windows); masuk dengan PIN, peran owner, supervisor, kasir, frontliner, perangkat harus disetujui di server; cadangan terenkripsi berekstensi `.hwpos`; sembilan tema, mode Terang, Gelap, Otomatis.
+- Belum diuji: pemasangan penuh di komputer bersih, sambungan dari PC kasir kedua, printer Epson TM-T88IV dan Blueprint BP-R80WD pada alat sungguhan, APK pada perangkat Android.
